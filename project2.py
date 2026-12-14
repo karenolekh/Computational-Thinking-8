@@ -45,7 +45,10 @@ if a == "practice" or a == "Practice":
         print("I'm so sorry, that did not get proccesed correctly, please pick Trampoline, Vault, Bars, Beam, or Floor! :)")
 elif a == "Competition" or a == "competition":
     comp = input("Where is your competition?")
-    print(f"OMG, I love {comp}!")
+    if comp == "idk" or comp == "I don't know":
+         print("Well, that's not good!")
+    else:
+        print(f"OMG, I love {comp}!")
     ev = input("What event do you start on?")
     if ev == "Floor" or ev == "floor":
           print("Your get a 10 and a standing ovation!")
