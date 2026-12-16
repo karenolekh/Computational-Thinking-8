@@ -51,11 +51,18 @@ elif a == "Competition" or a == "competition":
         print(f"OMG, I love {comp}!")
     ev = input("What event do you start on?")
     if ev == "Floor" or ev == "floor":
-          print("Your get a 10 and a standing ovation!")
+        print("You get a 10 and a standing ovation!")
+        print("You place first on every event and all around!")
     elif ev == "Bars" or ev == "bars":
-          print("Your get a 10 and a standing ovation!")
+        print("You get a 10 and a standing ovation!")
+        print("You place first on every event and all around!")
     elif ev == "Vault" or ev == "vault":
-              print("Your get a 10 and a standing ovation!")
+        print("You get a 10 and a standing ovation!")
+        print("You place first on every event and all around!")
     elif ev == "Beam" or ev == "beam":
-              print("Your get a 10 and a standing ovation!")
-    print("You place first on every event and all around!")
+        print("You get a 10 and a standing ovation!")
+        print("You place first on every event and all around!")
+    else:
+        print("I'm sorry, that wasn't one of your options, please choose vault, bars, beam, or floor.")
+else:
+    print("I'm sorry, that wasn't one of your options, please choose competition or practice.")
